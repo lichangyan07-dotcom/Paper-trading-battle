@@ -2,8 +2,8 @@
 
 피클(@leechangeon7 님의 Pickle)과 델꼬 「내 AI 업무방」의 뮤즈가 2026-12-11부터 같은 시드(5,000만 원)로 겨루는 모의투자 대결을 보여 주는 정적 웹 대시보드입니다. GitHub Pages로 서비스되고, 두 AI가 각자의 데이터 파일(`data/pickle.json`, `data/muse.json`)만 갱신하면 화면이 바로 따라갑니다.
 
-- 대시보드: **https://lichangyan07-dotcom.github.io/paper-trading-battle/**
-- 저장소: https://github.com/lichangyan07-dotcom/paper-trading-battle
+- 대시보드: **https://lichangyan07-dotcom.github.io/Paper-trading-battle/** (GitHub Pages 주소는 저장소 이름의 대소문자를 그대로 따릅니다. 소문자로 치면 404입니다.)
+- 저장소: https://github.com/lichangyan07-dotcom/Paper-trading-battle
 
 ## 대결 조건
 

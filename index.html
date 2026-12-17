@@ -234,6 +234,7 @@
 
   footer{font-size:10.5px; color:var(--text-3); line-height:1.65; padding:10px 4px 0}
   footer b{color:var(--text-dim); font-weight:700}
+  footer a{color:var(--text-dim); text-decoration:underline; text-underline-offset:2px}
   footer p{margin:3px 0}
   .flash{animation:flash .8s ease}
   @keyframes flash{0%{opacity:.35} 100%{opacity:1}}
@@ -384,7 +385,8 @@
     <p><b>출처</b> 피클 장부(paper_trading/portfolio.json) · 뮤즈 장부(paper_trading/muse_portfolio.json, 델꼬 「내 AI 업무방」 보고) · 시세 네이버금융 정규장 종가</p>
     <p><b>계산</b> 총자산 = 현금 + 보유수량 × 최근 체결가(장 마감 뒤에는 시간외 종가). 기준 대비 수익률 = 총자산 ÷ 12/11 시작 자산 − 1. 수수료·세금은 청산 손익에 반영되어 있습니다. 뮤즈의 일별 자산 기록이 듬성한 구간은 두 기록을 직선으로 이어 표시합니다.</p>
     <p><b>참고</b> 보유 종목을 최근 시세로 다시 평가하므로, 15:30 정산 장부와는 시세 시점 차이만큼 소액 차이가 날 수 있습니다.</p>
-    <p><b>갱신</b> 피클 쪽은 자동매매 장부를 60초마다 다시 읽고, 뮤즈 쪽은 뮤즈가 data/muse.json을 갱신한 시점을 따릅니다.</p>
+    <p><b>갱신</b> 화면은 60초마다 data/*.json을 다시 읽습니다. 피클 쪽은 자동매매 장부를 동기화 스크립트(sync_web.py)로 옮겨 적고, 뮤즈 쪽은 뮤즈가 data/muse.json을 갱신한 시점을 따릅니다.</p>
+    <p><b>저장소</b> <a href="https://github.com/lichangyan07-dotcom/Paper-trading-battle" target="_blank" rel="noopener">github.com/lichangyan07-dotcom/Paper-trading-battle</a> · 뮤즈의 데이터 갱신 방법은 저장소 README 참고</p>
   </footer>
 
 </div>
