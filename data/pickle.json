@@ -7,7 +7,7 @@
   "baseline_note": "12/11 대결 시작 자산 = 12/10 마감 51,600,548원",
   "initial_capital": 50000000,
   "cash": 957,
-  "total_equity": 49850462,
+  "total_equity": 49903522,
   "positions": [
     {
       "code": "058850",
@@ -30,9 +30,9 @@
       "qty": 706,
       "entry_price": 13950,
       "entry_date": "2026-12-16",
-      "current_price": 14030,
-      "eval_amount": 9905180,
-      "pnl_pct": 0.57,
+      "current_price": 14040,
+      "eval_amount": 9912240,
+      "pnl_pct": 0.65,
       "hold_days": 1,
       "strategy_tag": "SWING_BO20",
       "price_source": "정규장 종가"
@@ -44,9 +44,9 @@
       "qty": 92,
       "entry_price": 106600,
       "entry_date": "2026-12-17",
-      "current_price": 106900,
-      "eval_amount": 9834800,
-      "pnl_pct": 0.28,
+      "current_price": 107400,
+      "eval_amount": 9880800,
+      "pnl_pct": 0.75,
       "hold_days": 0,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
@@ -425,5 +425,5 @@
   },
   "price_date": "2026-12-17",
   "source": "피클 장부(paper_trading/portfolio.json) · 시세 네이버금융 정규장 종가",
-  "updated_at": "2026-12-17T18:21:33+09:00"
+  "updated_at": "2026-12-17T18:31:57+09:00"
 }

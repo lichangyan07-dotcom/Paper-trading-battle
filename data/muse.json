@@ -7,7 +7,7 @@
   "baseline_note": "12/11 시작 50,000,000원",
   "initial_capital": 50000000,
   "cash": 42164227,
-  "total_equity": 52602147,
+  "total_equity": 52616387,
   "positions": [
     {
       "code": "036710",
@@ -16,9 +16,9 @@
       "qty": 1424,
       "entry_price": 7020,
       "entry_date": "2026-12-11",
-      "current_price": 7330,
-      "eval_amount": 10437920,
-      "pnl_pct": 4.42,
+      "current_price": 7340,
+      "eval_amount": 10452160,
+      "pnl_pct": 4.56,
       "hold_days": 4,
       "strategy_tag": "PB_20_5R",
       "price_source": "정규장 종가"
