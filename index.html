@@ -249,6 +249,15 @@
   .auto i{width:6px; height:6px; border-radius:50%; background:#8B98A8}
   .auto[aria-pressed="true"] i{background:#3FD6A2}
 
+  @media (max-width:560px){
+    .hero-top{flex-wrap:wrap; row-gap:8px}
+    .hero-top > div:first-child{min-width:0; flex:1 1 auto}
+    .hero-title{font-size:21px}
+    .hero-sub{font-size:11px}
+    .live{margin-left:auto}
+    .ret{font-size:clamp(24px,7.8vw,32px)}
+  }
+
   @media (min-width:980px){
     .wrap{padding:20px 20px 0}
     .hero-title{font-size:29px}
