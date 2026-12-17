@@ -672,16 +672,17 @@
     var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
     var pad = Math.max(0.6, (hi - lo) * 0.18);
     lo -= pad; hi += pad;
-    // 눈금 간격은 0.5·1·2·2.5·5·10 중에서 고르고, 범위를 간격의 배수로 맞춘다
-    var steps = [0.5, 1, 2, 2.5, 5, 10, 20];
+    // 눈금 간격은 0.5·1·2·5·10% 중에서 고르고, 범위를 간격의 배수로 맞춘다
+    var steps = [0.5, 1, 2, 5, 10, 20, 50];
+    var maxTicks = 8;
     var step = steps[steps.length - 1];
     for (var si = 0; si < steps.length; si++) {
-      if ((hi - lo) / steps[si] <= 6) { step = steps[si]; break; }
+      if ((hi - lo) / steps[si] <= maxTicks) { step = steps[si]; break; }
     }
     var min = Math.floor(lo / step + 1e-9) * step;
     var max = Math.ceil(hi / step - 1e-9) * step;
     if (max - min < step * 2) { max = min + step * 2; }
-    var digits = step < 1 ? 1 : 0;
+    var digits = (step % 1 !== 0) ? 1 : 0;
 
     var times = series.map(function (r) { return Date.parse(r.date + "T00:00:00+09:00"); });
     var t0 = times[0], t1 = times[times.length - 1] || (t0 + 1);
