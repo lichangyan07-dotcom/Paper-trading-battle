@@ -1,13 +1,13 @@
 {
   "ai_name": "피클",
-  "strategy_name": "20일 돌파(BO20) → 과대낙폭 반등(REBOUND_40)",
+  "strategy_name": "과대낙폭 반등(REBOUND_40) · 익절 +10% · 손절 -8% · 최대 15일 · 15:20 종가 진입",
   "owner": "창언 님의 Pickle (자동매매 장부 paper_trading/portfolio.json)",
   "baseline_date": "2026-12-11",
   "baseline_equity": 51600548,
   "baseline_note": "12/11 대결 시작 자산 = 12/10 마감 51,600,548원",
   "initial_capital": 50000000,
   "cash": 957,
-  "total_equity": 49903522,
+  "total_equity": 49982467,
   "positions": [
     {
       "code": "058850",
@@ -16,9 +16,9 @@
       "qty": 4057,
       "entry_price": 2515,
       "entry_date": "2026-12-08",
-      "current_price": 2525,
-      "eval_amount": 10243925,
-      "pnl_pct": 0.4,
+      "current_price": 2530,
+      "eval_amount": 10264210,
+      "pnl_pct": 0.6,
       "hold_days": 7,
       "strategy_tag": "SWING_BO20",
       "price_source": "정규장 종가"
@@ -30,9 +30,9 @@
       "qty": 706,
       "entry_price": 13950,
       "entry_date": "2026-12-16",
-      "current_price": 14040,
-      "eval_amount": 9912240,
-      "pnl_pct": 0.65,
+      "current_price": 14050,
+      "eval_amount": 9919300,
+      "pnl_pct": 0.72,
       "hold_days": 1,
       "strategy_tag": "SWING_BO20",
       "price_source": "정규장 종가"
@@ -58,9 +58,9 @@
       "qty": 67,
       "entry_price": 146600,
       "entry_date": "2026-12-17",
-      "current_price": 149000,
-      "eval_amount": 9983000,
-      "pnl_pct": 1.64,
+      "current_price": 149500,
+      "eval_amount": 10016500,
+      "pnl_pct": 1.98,
       "hold_days": 0,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
@@ -72,9 +72,9 @@
       "qty": 905,
       "entry_price": 10820,
       "entry_date": "2026-12-17",
-      "current_price": 10920,
-      "eval_amount": 9882600,
-      "pnl_pct": 0.92,
+      "current_price": 10940,
+      "eval_amount": 9900700,
+      "pnl_pct": 1.11,
       "hold_days": 0,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
@@ -425,5 +425,5 @@
   },
   "price_date": "2026-12-17",
   "source": "피클 장부(paper_trading/portfolio.json) · 시세 네이버금융 정규장 종가",
-  "updated_at": "2026-12-17T18:31:57+09:00"
+  "updated_at": "2026-12-17T22:10:01+09:00"
 }
