@@ -1,0 +1,429 @@
+{
+  "ai_name": "피클",
+  "strategy_name": "20일 돌파(BO20) → 과대낙폭 반등(REBOUND_40)",
+  "owner": "창언 님의 Pickle (자동매매 장부 paper_trading/portfolio.json)",
+  "baseline_date": "2026-12-11",
+  "baseline_equity": 51600548,
+  "baseline_note": "12/11 대결 시작 자산 = 12/10 마감 51,600,548원",
+  "initial_capital": 50000000,
+  "cash": 957,
+  "total_equity": 49850462,
+  "positions": [
+    {
+      "code": "058850",
+      "name": "KTcs",
+      "market": "KOSPI",
+      "qty": 4057,
+      "entry_price": 2515,
+      "entry_date": "2026-12-08",
+      "current_price": 2525,
+      "eval_amount": 10243925,
+      "pnl_pct": 0.4,
+      "hold_days": 7,
+      "strategy_tag": "SWING_BO20",
+      "price_source": "정규장 종가"
+    },
+    {
+      "code": "281740",
+      "name": "레이크머티리얼즈",
+      "market": "KOSDAQ",
+      "qty": 706,
+      "entry_price": 13950,
+      "entry_date": "2026-12-16",
+      "current_price": 14030,
+      "eval_amount": 9905180,
+      "pnl_pct": 0.57,
+      "hold_days": 1,
+      "strategy_tag": "SWING_BO20",
+      "price_source": "정규장 종가"
+    },
+    {
+      "code": "086790",
+      "name": "하나금융지주",
+      "market": "KOSPI",
+      "qty": 92,
+      "entry_price": 106600,
+      "entry_date": "2026-12-17",
+      "current_price": 106900,
+      "eval_amount": 9834800,
+      "pnl_pct": 0.28,
+      "hold_days": 0,
+      "strategy_tag": "SWING_REBOUND_40",
+      "price_source": "정규장 종가"
+    },
+    {
+      "code": "035420",
+      "name": "NAVER",
+      "market": "KOSPI",
+      "qty": 67,
+      "entry_price": 146600,
+      "entry_date": "2026-12-17",
+      "current_price": 149000,
+      "eval_amount": 9983000,
+      "pnl_pct": 1.64,
+      "hold_days": 0,
+      "strategy_tag": "SWING_REBOUND_40",
+      "price_source": "정규장 종가"
+    },
+    {
+      "code": "293490",
+      "name": "카카오게임즈",
+      "market": "KOSDAQ",
+      "qty": 905,
+      "entry_price": 10820,
+      "entry_date": "2026-12-17",
+      "current_price": 10920,
+      "eval_amount": 9882600,
+      "pnl_pct": 0.92,
+      "hold_days": 0,
+      "strategy_tag": "SWING_REBOUND_40",
+      "price_source": "정규장 종가"
+    }
+  ],
+  "closed_trades": [
+    {
+      "code": "304840",
+      "name": "타임X AI",
+      "market": null,
+      "qty": 5167,
+      "entry_date": "2026-11-27",
+      "entry_price": 1935,
+      "exit_date": "2026-11-27",
+      "exit_price": 1859,
+      "pnl_pct": -4.13,
+      "pnl_amount": -413403,
+      "reason": "장중 데이 손절(-3.93%)",
+      "hold_days": 0,
+      "strategy_tag": "DAY_MOMENTUM_GAP",
+      "side": "day"
+    },
+    {
+      "code": "078590",
+      "name": "휴림에이텍",
+      "market": null,
+      "qty": 2750,
+      "entry_date": "2026-11-27",
+      "entry_price": 3635,
+      "exit_date": "2026-11-27",
+      "exit_price": 3525,
+      "pnl_pct": -3.23,
+      "pnl_amount": -323387,
+      "reason": "장중 데이 손절(-3.03%)",
+      "hold_days": 0,
+      "strategy_tag": "DAY_MOMENTUM_GAP",
+      "side": "day"
+    },
+    {
+      "code": "355390",
+      "name": "크라우드웍스",
+      "market": null,
+      "qty": 12962,
+      "entry_date": "2026-11-27",
+      "entry_price": 760,
+      "exit_date": "2026-11-30",
+      "exit_price": 916,
+      "pnl_pct": 20.27,
+      "pnl_amount": 1996848,
+      "reason": "장중 스윙 익절(+20.53%)",
+      "hold_days": 1,
+      "strategy_tag": "SWING_REBOUND_R",
+      "side": "swing"
+    },
+    {
+      "code": "335870",
+      "name": "윙스풋",
+      "market": null,
+      "qty": 1912,
+      "entry_date": "2026-11-30",
+      "entry_price": 5150,
+      "exit_date": "2026-11-30",
+      "exit_price": 4895,
+      "pnl_pct": -5.16,
+      "pnl_amount": -507755,
+      "reason": "장중 데이 손절(-4.95%)",
+      "hold_days": 0,
+      "strategy_tag": "DAY_MOMENTUM_GAP",
+      "side": "day"
+    },
+    {
+      "code": "000650",
+      "name": "천일고속",
+      "market": null,
+      "qty": 48,
+      "entry_date": "2026-11-30",
+      "entry_price": 201500,
+      "exit_date": "2026-11-30",
+      "exit_price": 196300,
+      "pnl_pct": -2.79,
+      "pnl_amount": -269896,
+      "reason": "15:20 데이 당일청산(-2.58%)",
+      "hold_days": 0,
+      "strategy_tag": "DAY_MOMENTUM_GAP",
+      "side": "day"
+    },
+    {
+      "code": "084670",
+      "name": "동양고속",
+      "market": null,
+      "qty": 274,
+      "entry_date": "2026-11-27",
+      "entry_price": 35850,
+      "exit_date": "2026-12-04",
+      "exit_price": 42600,
+      "pnl_pct": 18.57,
+      "pnl_amount": 1824682,
+      "reason": "장중 스윙 익절(+18.83%)",
+      "hold_days": 5,
+      "strategy_tag": "SWING_MOM_A",
+      "side": "swing"
+    },
+    {
+      "code": "192440",
+      "name": "슈피겐코리아",
+      "market": null,
+      "qty": 280,
+      "entry_date": "2026-11-30",
+      "entry_price": 36000,
+      "exit_date": "2026-12-04",
+      "exit_price": 34200,
+      "pnl_pct": -5.2,
+      "pnl_amount": -524664,
+      "reason": "장중 스윙 손절(-5.00%)",
+      "hold_days": 4,
+      "strategy_tag": "SWING_MOM_A",
+      "side": "swing"
+    },
+    {
+      "code": "475560",
+      "name": "더본코리아",
+      "market": null,
+      "qty": 673,
+      "entry_date": "2026-11-27",
+      "entry_price": 14630,
+      "exit_date": "2026-12-04",
+      "exit_price": 13970,
+      "pnl_pct": -4.72,
+      "pnl_amount": -464461,
+      "reason": "스윙 보유만기(5일, -4.51%)",
+      "hold_days": 5,
+      "strategy_tag": "SWING_MOM_A",
+      "side": "swing"
+    },
+    {
+      "code": "439090",
+      "name": "마녀공장",
+      "market": null,
+      "qty": 546,
+      "entry_date": "2026-12-02",
+      "entry_price": 18470,
+      "exit_date": "2026-12-04",
+      "exit_price": 18230,
+      "pnl_pct": -1.51,
+      "pnl_amount": -152460,
+      "reason": "스윙 트레일링(-1.30%, 고점 19,920원 대비 -8.48%)",
+      "hold_days": 2,
+      "strategy_tag": "SWING_BO20",
+      "side": "swing"
+    },
+    {
+      "code": "012030",
+      "name": "DB",
+      "market": null,
+      "qty": 3951,
+      "entry_date": "2026-12-02",
+      "entry_price": 2555,
+      "exit_date": "2026-12-08",
+      "exit_price": 2525,
+      "pnl_pct": -1.39,
+      "pnl_amount": -139997,
+      "reason": "장초반  트레일링(-1.17%, 고점 2,810원 대비 -10.14%)",
+      "hold_days": 4,
+      "strategy_tag": "SWING_BO20",
+      "side": "swing"
+    },
+    {
+      "code": "000650",
+      "name": "천일고속",
+      "market": null,
+      "qty": 50,
+      "entry_date": "2026-12-04",
+      "entry_price": 203500,
+      "exit_date": "2026-12-11",
+      "exit_price": 197700,
+      "pnl_pct": -3.06,
+      "pnl_amount": -311296,
+      "reason": "장중 스윙 트레일링(-2.85%, 고점 215,000원 대비 -8.05%)",
+      "hold_days": 5,
+      "strategy_tag": "SWING_BO20",
+      "side": "swing"
+    },
+    {
+      "code": "012750",
+      "name": "에스원",
+      "market": null,
+      "qty": 92,
+      "entry_date": "2026-12-07",
+      "entry_price": 110100,
+      "exit_date": "2026-12-14",
+      "exit_price": 101800,
+      "pnl_pct": -7.74,
+      "pnl_amount": -783850,
+      "reason": "장초반  트레일링(-7.54%, 고점 111,000원 대비 -8.29%)",
+      "hold_days": 5,
+      "strategy_tag": "SWING_BO20",
+      "side": "swing"
+    },
+    {
+      "code": "011200",
+      "name": "HMM",
+      "market": null,
+      "qty": 417,
+      "entry_date": "2026-12-07",
+      "entry_price": 24500,
+      "exit_date": "2026-12-15",
+      "exit_price": 22250,
+      "pnl_pct": -9.38,
+      "pnl_amount": -958338,
+      "reason": "장중 스윙 손절(-9.18%)",
+      "hold_days": 6,
+      "strategy_tag": "SWING_BO20",
+      "side": "swing"
+    },
+    {
+      "code": "236200",
+      "name": "슈프리마",
+      "market": null,
+      "qty": 166,
+      "entry_date": "2026-12-07",
+      "entry_price": 61300,
+      "exit_date": "2026-12-16",
+      "exit_price": 63500,
+      "pnl_pct": 3.37,
+      "pnl_amount": 342592,
+      "reason": "장초반  트레일링(+3.59%, 고점 69,600원 대비 -8.76%)",
+      "hold_days": 7,
+      "strategy_tag": "SWING_BO20",
+      "side": "swing"
+    },
+    {
+      "code": "089590",
+      "name": "제주항공",
+      "market": null,
+      "qty": 893,
+      "entry_date": "2026-12-14",
+      "entry_price": 10470,
+      "exit_date": "2026-12-17",
+      "exit_price": 10480,
+      "pnl_pct": -0.12,
+      "pnl_amount": -11189,
+      "reason": "장초반  트레일링(+0.10%, 고점 11,425원 대비 -8.27%)",
+      "hold_days": 3,
+      "strategy_tag": "SWING_BO20",
+      "side": "swing"
+    },
+    {
+      "code": "038290",
+      "name": "마크로젠",
+      "market": null,
+      "qty": 718,
+      "entry_date": "2026-12-15",
+      "entry_price": 12900,
+      "exit_date": "2026-12-17",
+      "exit_price": 14350,
+      "pnl_pct": 11.0,
+      "pnl_amount": 1019104,
+      "reason": "장초반  익절(+11.24%)",
+      "hold_days": 2,
+      "strategy_tag": "SWING_BO20",
+      "side": "swing"
+    },
+    {
+      "code": "003490",
+      "name": "대한항공",
+      "market": null,
+      "qty": 304,
+      "entry_date": "2026-12-14",
+      "entry_price": 32800,
+      "exit_date": "2026-12-17",
+      "exit_price": 30100,
+      "pnl_pct": -8.43,
+      "pnl_amount": -840597,
+      "reason": "장중 스윙 손절(-8.23%)",
+      "hold_days": 3,
+      "strategy_tag": "SWING_BO20",
+      "side": "swing"
+    }
+  ],
+  "daily_equity": [
+    {
+      "date": "2026-11-27",
+      "total_equity": 49307092
+    },
+    {
+      "date": "2026-11-30",
+      "total_equity": 50527575
+    },
+    {
+      "date": "2026-12-01",
+      "total_equity": 50060345
+    },
+    {
+      "date": "2026-12-02",
+      "total_equity": 50218793
+    },
+    {
+      "date": "2026-12-03",
+      "total_equity": 50590003
+    },
+    {
+      "date": "2026-12-04",
+      "total_equity": 51316484
+    },
+    {
+      "date": "2026-12-07",
+      "total_equity": 51863492
+    },
+    {
+      "date": "2026-12-08",
+      "total_equity": 51617738
+    },
+    {
+      "date": "2026-12-09",
+      "total_equity": 51603963
+    },
+    {
+      "date": "2026-12-10",
+      "total_equity": 51600548
+    },
+    {
+      "date": "2026-12-11",
+      "total_equity": 49908133
+    },
+    {
+      "date": "2026-12-14",
+      "total_equity": 50954284
+    },
+    {
+      "date": "2026-12-15",
+      "total_equity": 49291899
+    },
+    {
+      "date": "2026-12-16",
+      "total_equity": 49259205
+    },
+    {
+      "date": "2026-12-17",
+      "total_equity": 49814447
+    }
+  ],
+  "stats": {
+    "win_count": 4,
+    "loss_count": 13,
+    "win_rate": 23.5,
+    "realized_pnl": -518067,
+    "mdd_pct": -5.02
+  },
+  "price_date": "2026-12-17",
+  "source": "피클 장부(paper_trading/portfolio.json) · 시세 네이버금융 정규장 종가",
+  "updated_at": "2026-12-17T18:21:33+09:00"
+}
