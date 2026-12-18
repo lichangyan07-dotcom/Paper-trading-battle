@@ -5,7 +5,7 @@
   "baseline_equity": 50000000,
   "initial_capital": 50000000,
   "cash": 42164227,
-  "total_equity": 52616387,
+  "total_equity": 52758787,
   "positions": [
     {
       "code": "036710",
@@ -13,10 +13,10 @@
       "qty": 1424,
       "entry_price": 7020,
       "entry_date": "2026-12-11",
-      "current_price": 7340,
-      "eval_amount": 10452160,
-      "pnl_pct": 4.56,
-      "hold_days": 5
+      "current_price": 7440,
+      "eval_amount": 10594560,
+      "pnl_pct": 5.98,
+      "hold_days": 6
     }
   ],
   "closed_trades": [
@@ -89,6 +89,10 @@
     {
       "date": "2026-12-17",
       "total_equity": 52616387
+    },
+    {
+      "date": "2026-12-18",
+      "total_equity": 52758787
     }
   ],
   "stats": {
@@ -98,5 +102,5 @@
     "realized_pnl": 2162207,
     "mdd_pct": null
   },
-  "updated_at": "2026-12-17T19:10:01+09:00"
+  "updated_at": "2026-12-18T16:16:16+09:00"
 }
