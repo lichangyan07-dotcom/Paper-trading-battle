@@ -6,8 +6,8 @@
   "baseline_equity": 51600548,
   "baseline_note": "12/11 대결 시작 자산 = 12/10 마감 51,600,548원",
   "initial_capital": 50000000,
-  "cash": 957,
-  "total_equity": 50290152,
+  "cash": 10576823,
+  "total_equity": 51610833,
   "positions": [
     {
       "code": "058850",
@@ -16,24 +16,10 @@
       "qty": 4057,
       "entry_price": 2515,
       "entry_date": "2026-12-08",
-      "current_price": 2515,
-      "eval_amount": 10203355,
-      "pnl_pct": 0.0,
+      "current_price": 2530,
+      "eval_amount": 10264210,
+      "pnl_pct": 0.6,
       "hold_days": 8,
-      "strategy_tag": "SWING_BO20",
-      "price_source": "정규장 종가"
-    },
-    {
-      "code": "281740",
-      "name": "레이크머티리얼즈",
-      "market": "KOSDAQ",
-      "qty": 706,
-      "entry_price": 13950,
-      "entry_date": "2026-12-16",
-      "current_price": 13890,
-      "eval_amount": 9806340,
-      "pnl_pct": -0.43,
-      "hold_days": 2,
       "strategy_tag": "SWING_BO20",
       "price_source": "정규장 종가"
     },
@@ -44,9 +30,9 @@
       "qty": 92,
       "entry_price": 106600,
       "entry_date": "2026-12-17",
-      "current_price": 109100,
-      "eval_amount": 10037200,
-      "pnl_pct": 2.35,
+      "current_price": 109600,
+      "eval_amount": 10083200,
+      "pnl_pct": 2.81,
       "hold_days": 1,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
@@ -58,9 +44,9 @@
       "qty": 67,
       "entry_price": 146600,
       "entry_date": "2026-12-17",
-      "current_price": 150300,
-      "eval_amount": 10070100,
-      "pnl_pct": 2.52,
+      "current_price": 154500,
+      "eval_amount": 10351500,
+      "pnl_pct": 5.39,
       "hold_days": 1,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
@@ -72,9 +58,9 @@
       "qty": 905,
       "entry_price": 10820,
       "entry_date": "2026-12-17",
-      "current_price": 11240,
-      "eval_amount": 10172200,
-      "pnl_pct": 3.88,
+      "current_price": 11420,
+      "eval_amount": 10335100,
+      "pnl_pct": 5.55,
       "hold_days": 1,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
@@ -352,6 +338,22 @@
       "hold_days": 3,
       "strategy_tag": "SWING_BO20",
       "side": "swing"
+    },
+    {
+      "code": "281740",
+      "name": "레이크머티리얼즈",
+      "market": null,
+      "qty": 706,
+      "entry_date": "2026-12-16",
+      "entry_price": 13950,
+      "exit_date": "2026-12-21",
+      "exit_price": 15010,
+      "pnl_pct": 7.37,
+      "pnl_amount": 725689,
+      "reason": "장중 스윙 익절(+7.60%)",
+      "hold_days": 3,
+      "strategy_tag": "SWING_BO20",
+      "side": "swing"
     }
   ],
   "daily_equity": [
@@ -421,13 +423,13 @@
     }
   ],
   "stats": {
-    "win_count": 4,
+    "win_count": 5,
     "loss_count": 13,
-    "win_rate": 23.5,
-    "realized_pnl": -518067,
+    "win_rate": 27.8,
+    "realized_pnl": 207622,
     "mdd_pct": -5.02
   },
-  "price_date": "2026-12-18",
+  "price_date": "2026-12-21",
   "source": "피클 장부(paper_trading/portfolio.json) · 시세 네이버금융 정규장 종가",
-  "updated_at": "2026-12-18T16:15:40+09:00"
+  "updated_at": "2026-12-21T09:03:53+09:00"
 }
