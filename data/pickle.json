@@ -6,8 +6,8 @@
   "baseline_equity": 51600548,
   "baseline_note": "12/11 대결 시작 자산 = 12/10 마감 51,600,548원",
   "initial_capital": 50000000,
-  "cash": 1107085,
-  "total_equity": 52524805,
+  "cash": 8972273,
+  "total_equity": 50271378,
   "positions": [
     {
       "code": "058850",
@@ -16,9 +16,9 @@
       "qty": 4057,
       "entry_price": 2515,
       "entry_date": "2026-12-08",
-      "current_price": 2560,
-      "eval_amount": 10385920,
-      "pnl_pct": 1.79,
+      "current_price": 2565,
+      "eval_amount": 10406205,
+      "pnl_pct": 1.99,
       "hold_days": 10,
       "strategy_tag": "SWING_BO20",
       "price_source": "정규장 종가"
@@ -30,9 +30,9 @@
       "qty": 92,
       "entry_price": 106600,
       "entry_date": "2026-12-17",
-      "current_price": 110300,
-      "eval_amount": 10147600,
-      "pnl_pct": 3.47,
+      "current_price": 112400,
+      "eval_amount": 10340800,
+      "pnl_pct": 5.44,
       "hold_days": 3,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
@@ -44,9 +44,9 @@
       "qty": 67,
       "entry_price": 146600,
       "entry_date": "2026-12-17",
-      "current_price": 155900,
-      "eval_amount": 10445300,
-      "pnl_pct": 6.34,
+      "current_price": 156300,
+      "eval_amount": 10472100,
+      "pnl_pct": 6.62,
       "hold_days": 3,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
@@ -58,23 +58,9 @@
       "qty": 9,
       "entry_price": 1115000,
       "entry_date": "2026-12-21",
-      "current_price": 1110000,
-      "eval_amount": 9990000,
-      "pnl_pct": -0.45,
-      "hold_days": 1,
-      "strategy_tag": "SWING_REBOUND_40",
-      "price_source": "정규장 종가"
-    },
-    {
-      "code": "491000",
-      "name": "리브스메드",
-      "market": "KOSDAQ",
-      "qty": 253,
-      "entry_price": 40450,
-      "entry_date": "2026-12-21",
-      "current_price": 41300,
-      "eval_amount": 10448900,
-      "pnl_pct": 2.1,
+      "current_price": 1120000,
+      "eval_amount": 10080000,
+      "pnl_pct": 0.45,
       "hold_days": 1,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
@@ -384,6 +370,22 @@
       "hold_days": 2,
       "strategy_tag": "SWING_REBOUND_40",
       "side": "swing"
+    },
+    {
+      "code": "491000",
+      "name": "리브스메드",
+      "market": null,
+      "qty": 253,
+      "entry_date": "2026-12-21",
+      "entry_price": 40450,
+      "exit_date": "2026-12-23",
+      "exit_price": 31150,
+      "pnl_pct": -23.16,
+      "pnl_amount": -2370197,
+      "reason": "장초반  손절(-22.99%)",
+      "hold_days": 2,
+      "strategy_tag": "SWING_REBOUND_40",
+      "side": "swing"
     }
   ],
   "daily_equity": [
@@ -462,12 +464,12 @@
   ],
   "stats": {
     "win_count": 6,
-    "loss_count": 13,
-    "win_rate": 31.6,
-    "realized_pnl": 1216205,
+    "loss_count": 14,
+    "win_rate": 30.0,
+    "realized_pnl": -1153992,
     "mdd_pct": -5.02
   },
-  "price_date": "2026-12-22",
+  "price_date": "2026-12-23",
   "source": "피클 장부(paper_trading/portfolio.json) · 시세 네이버금융 정규장 종가",
-  "updated_at": "2026-12-22T16:15:44+09:00"
+  "updated_at": "2026-12-23T09:05:52+09:00"
 }
