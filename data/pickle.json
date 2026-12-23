@@ -6,8 +6,8 @@
   "baseline_equity": 51600548,
   "baseline_note": "12/11 대결 시작 자산 = 12/10 마감 51,600,548원",
   "initial_capital": 50000000,
-  "cash": 8972273,
-  "total_equity": 50460593,
+  "cash": 138348,
+  "total_equity": 50384983,
   "positions": [
     {
       "code": "058850",
@@ -16,10 +16,10 @@
       "qty": 4057,
       "entry_price": 2515,
       "entry_date": "2026-12-08",
-      "current_price": 2560,
-      "eval_amount": 10385920,
-      "pnl_pct": 1.79,
-      "hold_days": 10,
+      "current_price": 2555,
+      "eval_amount": 10365635,
+      "pnl_pct": 1.59,
+      "hold_days": 11,
       "strategy_tag": "SWING_BO20",
       "price_source": "정규장 종가"
     },
@@ -30,10 +30,10 @@
       "qty": 92,
       "entry_price": 106600,
       "entry_date": "2026-12-17",
-      "current_price": 112800,
-      "eval_amount": 10377600,
-      "pnl_pct": 5.82,
-      "hold_days": 3,
+      "current_price": 112500,
+      "eval_amount": 10350000,
+      "pnl_pct": 5.53,
+      "hold_days": 4,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
     },
@@ -44,10 +44,10 @@
       "qty": 67,
       "entry_price": 146600,
       "entry_date": "2026-12-17",
-      "current_price": 157400,
-      "eval_amount": 10545800,
-      "pnl_pct": 7.37,
-      "hold_days": 3,
+      "current_price": 156200,
+      "eval_amount": 10465400,
+      "pnl_pct": 6.55,
+      "hold_days": 4,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
     },
@@ -58,10 +58,24 @@
       "qty": 9,
       "entry_price": 1115000,
       "entry_date": "2026-12-21",
-      "current_price": 1131000,
-      "eval_amount": 10179000,
-      "pnl_pct": 1.43,
-      "hold_days": 1,
+      "current_price": 1137000,
+      "eval_amount": 10233000,
+      "pnl_pct": 1.97,
+      "hold_days": 2,
+      "strategy_tag": "SWING_REBOUND_40",
+      "price_source": "정규장 종가"
+    },
+    {
+      "code": "036930",
+      "name": "주성엔지니어링",
+      "market": "KOSDAQ",
+      "qty": 63,
+      "entry_price": 140200,
+      "entry_date": "2026-12-23",
+      "current_price": 140200,
+      "eval_amount": 8832600,
+      "pnl_pct": 0.0,
+      "hold_days": 0,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
     }
@@ -471,5 +485,5 @@
   },
   "price_date": "2026-12-23",
   "source": "피클 장부(paper_trading/portfolio.json) · 시세 네이버금융 정규장 종가",
-  "updated_at": "2026-12-23T09:18:15+09:00"
+  "updated_at": "2026-12-23T15:20:31+09:00"
 }
