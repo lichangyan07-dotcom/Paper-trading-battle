@@ -4,19 +4,52 @@
   "baseline_date": "2026-12-11",
   "baseline_equity": 50000000,
   "initial_capital": 50000000,
-  "cash": 41754794,
-  "total_equity": 51783914,
+  "cash": 11886299,
+  "total_equity": 51802419,
   "positions": [
     {
-      "code": "092200",
-      "name": "디아이씨",
-      "qty": 1488,
-      "entry_price": 6720,
-      "entry_date": "2026-12-22",
-      "current_price": 6740,
-      "eval_amount": 10029120,
-      "pnl_pct": 0.3,
-      "hold_days": 2
+      "code": "140410",
+      "name": "메지온",
+      "qty": 136,
+      "entry_price": 73000,
+      "entry_date": "2026-12-24",
+      "current_price": 73000,
+      "eval_amount": 9928000,
+      "pnl_pct": 0.0,
+      "hold_days": 0
+    },
+    {
+      "code": "048410",
+      "name": "현대바이오",
+      "qty": 1459,
+      "entry_price": 6850,
+      "entry_date": "2026-12-24",
+      "current_price": 6850,
+      "eval_amount": 9994150,
+      "pnl_pct": 0.0,
+      "hold_days": 0
+    },
+    {
+      "code": "027360",
+      "name": "아주IB투자",
+      "qty": 2309,
+      "entry_price": 4330,
+      "entry_date": "2026-12-24",
+      "current_price": 4330,
+      "eval_amount": 9997970,
+      "pnl_pct": 0.0,
+      "hold_days": 0
+    },
+    {
+      "code": "282330",
+      "name": "BGF리테일",
+      "qty": 70,
+      "entry_price": 142800,
+      "entry_date": "2026-12-24",
+      "current_price": 142800,
+      "eval_amount": 9996000,
+      "pnl_pct": 0.0,
+      "hold_days": 0
     }
   ],
   "closed_trades": [
@@ -115,6 +148,18 @@
       "pnl_amount": -664483,
       "reason": "트레일링",
       "hold_days": 1
+    },
+    {
+      "name": "디아이씨",
+      "entry_date": "2026-12-22",
+      "entry_price": 6720,
+      "exit_date": "2026-12-24",
+      "exit_price": 6770,
+      "qty": 1488,
+      "pnl_pct": 0.53,
+      "pnl_amount": 52753,
+      "reason": "트레일링",
+      "hold_days": 2
     }
   ],
   "daily_equity": [
@@ -156,11 +201,11 @@
     }
   ],
   "stats": {
-    "win_count": 4,
+    "win_count": 5,
     "loss_count": 4,
-    "win_rate": 50.0,
-    "realized_pnl": 1755654,
+    "win_rate": 55.6,
+    "realized_pnl": 1808407,
     "mdd_pct": null
   },
-  "updated_at": "2026-12-23T16:21:30+09:00"
+  "updated_at": "2026-12-24T09:14:27+09:00"
 }
