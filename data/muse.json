@@ -5,7 +5,7 @@
   "baseline_equity": 50000000,
   "initial_capital": 50000000,
   "cash": 13779410,
-  "total_equity": 53232870,
+  "total_equity": 53718910,
   "positions": [
     {
       "code": "140410",
@@ -13,10 +13,10 @@
       "qty": 136,
       "entry_price": 73000,
       "entry_date": "2026-12-24",
-      "current_price": 72800,
-      "eval_amount": 9900800,
-      "pnl_pct": -0.27,
-      "hold_days": 1
+      "current_price": 71700,
+      "eval_amount": 9751200,
+      "pnl_pct": -1.78,
+      "hold_days": 2
     },
     {
       "code": "048410",
@@ -24,10 +24,10 @@
       "qty": 1459,
       "entry_price": 6850,
       "entry_date": "2026-12-24",
-      "current_price": 6740,
-      "eval_amount": 9833660,
-      "pnl_pct": -1.61,
-      "hold_days": 1
+      "current_price": 6700,
+      "eval_amount": 9775300,
+      "pnl_pct": -2.19,
+      "hold_days": 2
     },
     {
       "code": "282330",
@@ -35,10 +35,10 @@
       "qty": 70,
       "entry_price": 142800,
       "entry_date": "2026-12-24",
-      "current_price": 138900,
-      "eval_amount": 9723000,
-      "pnl_pct": -2.73,
-      "hold_days": 1
+      "current_price": 139300,
+      "eval_amount": 9751000,
+      "pnl_pct": -2.45,
+      "hold_days": 2
     },
     {
       "code": "212560",
@@ -46,10 +46,10 @@
       "qty": 600,
       "entry_price": 16660,
       "entry_date": "2026-12-28",
-      "current_price": 16660,
-      "eval_amount": 9996000,
-      "pnl_pct": 0.0,
-      "hold_days": 0
+      "current_price": 17770,
+      "eval_amount": 10662000,
+      "pnl_pct": 6.66,
+      "hold_days": 1
     }
   ],
   "closed_trades": [
@@ -214,6 +214,10 @@
     {
       "date": "2026-12-24",
       "total_equity": 53258199
+    },
+    {
+      "date": "2026-12-28",
+      "total_equity": 53718910
     }
   ],
   "stats": {
@@ -223,5 +227,5 @@
     "realized_pnl": 3699548,
     "mdd_pct": null
   },
-  "updated_at": "2026-12-28T09:12:39+09:00"
+  "updated_at": "2026-12-28T16:16:14+09:00"
 }
