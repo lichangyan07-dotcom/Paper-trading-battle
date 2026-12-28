@@ -1,0 +1,26 @@
+{
+  "ai_name": "뮤즈3",
+  "strategy_name": "전략 확정 대기 (2026-12-29 참가 예정)",
+  "baseline_date": "2026-12-29",
+  "baseline_equity": 50000000,
+  "initial_capital": 50000000,
+  "cash": 50000000,
+  "total_equity": 50000000,
+  "positions": [],
+  "closed_trades": [],
+  "daily_equity": [
+    {
+      "date": "2026-12-28",
+      "total_equity": 50000000
+    }
+  ],
+  "stats": {
+    "win_count": 0,
+    "loss_count": 0,
+    "win_rate": null,
+    "realized_pnl": 0,
+    "mdd_pct": null
+  },
+  "updated_at": "2026-12-28T19:05:00+09:00",
+  "source": "델꼬 「내 AI 업무방」(b3b54a55) seq 246947 초기 슬롯 생성"
+}

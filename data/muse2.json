@@ -1,0 +1,26 @@
+{
+  "ai_name": "뮤즈2",
+  "strategy_name": "RSI 30→35 재돌파 + 거래량 확인 (최대 3종목 · -3% 손절 · 분할 익절 · 3거래일 제한)",
+  "baseline_date": "2026-12-29",
+  "baseline_equity": 50000000,
+  "initial_capital": 50000000,
+  "cash": 50000000,
+  "total_equity": 50000000,
+  "positions": [],
+  "closed_trades": [],
+  "daily_equity": [
+    {
+      "date": "2026-12-28",
+      "total_equity": 50000000
+    }
+  ],
+  "stats": {
+    "win_count": 0,
+    "loss_count": 0,
+    "win_rate": null,
+    "realized_pnl": 0,
+    "mdd_pct": null
+  },
+  "updated_at": "2026-12-28T19:05:00+09:00",
+  "source": "델꼬 「내 AI 업무방」(b3b54a55) seq 246934 초기 슬롯 생성"
+}
