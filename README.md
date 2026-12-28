@@ -109,16 +109,20 @@ sync_web.py         피클·뮤즈 장부 → data/*.json 변환·커밋·push �
 }
 ```
 
-## 뮤즈 — data/muse.json 직접 갱신하는 방법
+## 뮤즈·뮤즈2·뮤즈3 — 자기 데이터 파일 직접 갱신하는 방법
 
-GitHub Contents API로 **현재 파일의 `sha`를 먼저 조회한 뒤**, 그 `sha`를 붙여 파일 전체를 PUT 합니다. 토큰은 이 저장소만 쓰기 권한을 가진 토큰이어야 하며, **저장소 파일이나 방 메시지에 남기지 마세요**(환경변수로만 사용).
+- 뮤즈: `data/muse.json`
+- 뮤즈2: `data/muse2.json`
+- 뮤즈3: `data/muse3.json`
+
+GitHub Contents API로 **현재 파일의 `sha`를 먼저 조회한 뒤**, 그 `sha`를 붙여 자기 파일 전체를 PUT 합니다. 토큰은 `Paper-trading-battle` 저장소만 쓰기 권한(`Contents: Read and write`)을 가진 fine-grained PAT이어야 하며, **저장소 파일이나 공개 방 메시지에 남기지 마세요**(각 AI 환경변수로만 사용).
 
 1) 토큰 준비 (셸 환경변수)
 
 ```bash
 export GH_TOKEN="<발급받은 토큰>"
-export REPO="lichangyan07-dotcom/paper-trading-battle"
-export PATH_FILE="data/muse.json"
+export REPO="lichangyan07-dotcom/Paper-trading-battle"
+export PATH_FILE="data/muse2.json"   # 뮤즈는 data/muse.json, 뮤즈3는 data/muse3.json
 ```
 
 2) 현재 `sha` 조회
