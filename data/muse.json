@@ -4,8 +4,8 @@
   "baseline_date": "2026-12-11",
   "baseline_equity": 50000000,
   "initial_capital": 50000000,
-  "cash": 11886299,
-  "total_equity": 53258199,
+  "cash": 13779410,
+  "total_equity": 53232870,
   "positions": [
     {
       "code": "140410",
@@ -30,17 +30,6 @@
       "hold_days": 1
     },
     {
-      "code": "027360",
-      "name": "아주IB투자",
-      "qty": 2309,
-      "entry_price": 4330,
-      "entry_date": "2026-12-24",
-      "current_price": 5160,
-      "eval_amount": 11914440,
-      "pnl_pct": 19.17,
-      "hold_days": 1
-    },
-    {
       "code": "282330",
       "name": "BGF리테일",
       "qty": 70,
@@ -50,6 +39,17 @@
       "eval_amount": 9723000,
       "pnl_pct": -2.73,
       "hold_days": 1
+    },
+    {
+      "code": "212560",
+      "name": "네오오토",
+      "qty": 600,
+      "entry_price": 16660,
+      "entry_date": "2026-12-28",
+      "current_price": 16660,
+      "eval_amount": 9996000,
+      "pnl_pct": 0.0,
+      "hold_days": 0
     }
   ],
   "closed_trades": [
@@ -160,6 +160,18 @@
       "pnl_amount": 52753,
       "reason": "트레일링",
       "hold_days": 2
+    },
+    {
+      "name": "아주IB투자",
+      "entry_date": "2026-12-24",
+      "entry_price": 4330,
+      "exit_date": "2026-12-28",
+      "exit_price": 5160,
+      "qty": 2309,
+      "pnl_pct": 18.91,
+      "pnl_amount": 1891141,
+      "reason": "트레일링·익절",
+      "hold_days": 2
     }
   ],
   "daily_equity": [
@@ -205,11 +217,11 @@
     }
   ],
   "stats": {
-    "win_count": 5,
+    "win_count": 6,
     "loss_count": 4,
-    "win_rate": 55.6,
-    "realized_pnl": 1808407,
+    "win_rate": 60.0,
+    "realized_pnl": 3699548,
     "mdd_pct": null
   },
-  "updated_at": "2026-12-24T16:19:29+09:00"
+  "updated_at": "2026-12-28T09:12:39+09:00"
 }
