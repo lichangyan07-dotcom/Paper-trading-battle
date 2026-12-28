@@ -7,7 +7,7 @@
   "baseline_note": "12/11 대결 시작 자산 = 12/10 마감 51,600,548원",
   "initial_capital": 50000000,
   "cash": 138348,
-  "total_equity": 50347153,
+  "total_equity": 49784168,
   "positions": [
     {
       "code": "058850",
@@ -16,9 +16,9 @@
       "qty": 4057,
       "entry_price": 2515,
       "entry_date": "2026-12-08",
-      "current_price": 2565,
-      "eval_amount": 10406205,
-      "pnl_pct": 1.99,
+      "current_price": 2560,
+      "eval_amount": 10385920,
+      "pnl_pct": 1.79,
       "hold_days": 12,
       "strategy_tag": "SWING_BO20",
       "price_source": "정규장 종가"
@@ -30,9 +30,9 @@
       "qty": 92,
       "entry_price": 106600,
       "entry_date": "2026-12-17",
-      "current_price": 113700,
-      "eval_amount": 10460400,
-      "pnl_pct": 6.66,
+      "current_price": 114300,
+      "eval_amount": 10515600,
+      "pnl_pct": 7.22,
       "hold_days": 5,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
@@ -44,9 +44,9 @@
       "qty": 67,
       "entry_price": 146600,
       "entry_date": "2026-12-17",
-      "current_price": 158500,
-      "eval_amount": 10619500,
-      "pnl_pct": 8.12,
+      "current_price": 155500,
+      "eval_amount": 10418500,
+      "pnl_pct": 6.07,
       "hold_days": 5,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
@@ -58,9 +58,9 @@
       "qty": 9,
       "entry_price": 1115000,
       "entry_date": "2026-12-21",
-      "current_price": 1087000,
-      "eval_amount": 9783000,
-      "pnl_pct": -2.51,
+      "current_price": 1073000,
+      "eval_amount": 9657000,
+      "pnl_pct": -3.77,
       "hold_days": 3,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
@@ -72,9 +72,9 @@
       "qty": 63,
       "entry_price": 140200,
       "entry_date": "2026-12-23",
-      "current_price": 141900,
-      "eval_amount": 8939700,
-      "pnl_pct": 1.21,
+      "current_price": 137600,
+      "eval_amount": 8668800,
+      "pnl_pct": -1.85,
       "hold_days": 1,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
@@ -491,7 +491,7 @@
     "realized_pnl": -1153992,
     "mdd_pct": -5.02
   },
-  "price_date": "2026-12-24",
+  "price_date": "2026-12-28",
   "source": "피클 장부(paper_trading/portfolio.json) · 시세 네이버금융 정규장 종가",
-  "updated_at": "2026-12-24T16:16:07+09:00"
+  "updated_at": "2026-12-28T09:17:27+09:00"
 }
