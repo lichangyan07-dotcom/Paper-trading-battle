@@ -7,7 +7,7 @@
   "baseline_note": "12/11 대결 시작 자산 = 12/10 마감 51,600,548원",
   "initial_capital": 50000000,
   "cash": 138348,
-  "total_equity": 50046173,
+  "total_equity": 50334003,
   "positions": [
     {
       "code": "058850",
@@ -16,10 +16,10 @@
       "qty": 4057,
       "entry_price": 2515,
       "entry_date": "2026-12-08",
-      "current_price": 2525,
-      "eval_amount": 10243925,
-      "pnl_pct": 0.4,
-      "hold_days": 13,
+      "current_price": 2515,
+      "eval_amount": 10203355,
+      "pnl_pct": 0.0,
+      "hold_days": 14,
       "strategy_tag": "SWING_BO20",
       "price_source": "정규장 종가"
     },
@@ -30,10 +30,10 @@
       "qty": 92,
       "entry_price": 106600,
       "entry_date": "2026-12-17",
-      "current_price": 113200,
-      "eval_amount": 10414400,
-      "pnl_pct": 6.19,
-      "hold_days": 6,
+      "current_price": 114800,
+      "eval_amount": 10561600,
+      "pnl_pct": 7.69,
+      "hold_days": 7,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
     },
@@ -44,10 +44,10 @@
       "qty": 67,
       "entry_price": 146600,
       "entry_date": "2026-12-17",
-      "current_price": 156700,
-      "eval_amount": 10498900,
-      "pnl_pct": 6.89,
-      "hold_days": 6,
+      "current_price": 157900,
+      "eval_amount": 10579300,
+      "pnl_pct": 7.71,
+      "hold_days": 7,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
     },
@@ -58,10 +58,10 @@
       "qty": 9,
       "entry_price": 1115000,
       "entry_date": "2026-12-21",
-      "current_price": 1095000,
-      "eval_amount": 9855000,
-      "pnl_pct": -1.79,
-      "hold_days": 4,
+      "current_price": 1116000,
+      "eval_amount": 10044000,
+      "pnl_pct": 0.09,
+      "hold_days": 5,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
     },
@@ -72,10 +72,10 @@
       "qty": 63,
       "entry_price": 140200,
       "entry_date": "2026-12-23",
-      "current_price": 141200,
-      "eval_amount": 8895600,
-      "pnl_pct": 0.71,
-      "hold_days": 2,
+      "current_price": 139800,
+      "eval_amount": 8807400,
+      "pnl_pct": -0.29,
+      "hold_days": 3,
       "strategy_tag": "SWING_REBOUND_40",
       "price_source": "정규장 종가"
     }
@@ -486,6 +486,10 @@
     {
       "date": "2026-12-28",
       "total_equity": 49462803
+    },
+    {
+      "date": "2026-12-29",
+      "total_equity": 50415143
     }
   ],
   "stats": {
@@ -497,5 +501,5 @@
   },
   "price_date": "2026-12-29",
   "source": "피클 장부(paper_trading/portfolio.json) · 시세 네이버금융 정규장 종가",
-  "updated_at": "2026-12-29T09:16:07+09:00"
+  "updated_at": "2026-12-29T16:15:32+09:00"
 }
