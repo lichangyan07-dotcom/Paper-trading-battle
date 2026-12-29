@@ -4,20 +4,9 @@
   "baseline_date": "2026-12-11",
   "baseline_equity": 50000000,
   "initial_capital": 50000000,
-  "cash": 13779410,
-  "total_equity": 53718910,
+  "cash": 34240406,
+  "total_equity": 53766706,
   "positions": [
-    {
-      "code": "140410",
-      "name": "메지온",
-      "qty": 136,
-      "entry_price": 73000,
-      "entry_date": "2026-12-24",
-      "current_price": 71700,
-      "eval_amount": 9751200,
-      "pnl_pct": -1.78,
-      "hold_days": 2
-    },
     {
       "code": "048410",
       "name": "현대바이오",
@@ -39,17 +28,6 @@
       "eval_amount": 9751000,
       "pnl_pct": -2.45,
       "hold_days": 2
-    },
-    {
-      "code": "212560",
-      "name": "네오오토",
-      "qty": 600,
-      "entry_price": 16660,
-      "entry_date": "2026-12-28",
-      "current_price": 17770,
-      "eval_amount": 10662000,
-      "pnl_pct": 6.66,
-      "hold_days": 1
     }
   ],
   "closed_trades": [
@@ -172,6 +150,30 @@
       "pnl_amount": 1891141,
       "reason": "트레일링·익절",
       "hold_days": 2
+    },
+    {
+      "name": "메지온",
+      "entry_date": "2026-12-24",
+      "entry_price": 73000,
+      "exit_date": "2026-12-29",
+      "exit_price": 72000,
+      "qty": 136,
+      "pnl_pct": -1.58,
+      "pnl_amount": -157073,
+      "reason": "트레일링",
+      "hold_days": 3
+    },
+    {
+      "name": "네오오토",
+      "entry_date": "2026-12-28",
+      "entry_price": 16660,
+      "exit_date": "2026-12-29",
+      "exit_price": 17850,
+      "qty": 600,
+      "pnl_pct": 6.91,
+      "pnl_amount": 691081,
+      "reason": "트레일링",
+      "hold_days": 1
     }
   ],
   "daily_equity": [
@@ -221,11 +223,11 @@
     }
   ],
   "stats": {
-    "win_count": 6,
-    "loss_count": 4,
-    "win_rate": 60.0,
-    "realized_pnl": 3699548,
+    "win_count": 7,
+    "loss_count": 5,
+    "win_rate": 58.3,
+    "realized_pnl": 4233556,
     "mdd_pct": null
   },
-  "updated_at": "2026-12-28T16:16:14+09:00"
+  "updated_at": "2026-12-29T09:13:35+09:00"
 }
