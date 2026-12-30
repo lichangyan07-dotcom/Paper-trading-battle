@@ -4,8 +4,8 @@
   "baseline_date": "2026-12-11",
   "baseline_equity": 50000000,
   "initial_capital": 50000000,
-  "cash": 34240406,
-  "total_equity": 54044506,
+  "cash": 4490245,
+  "total_equity": 54040045,
   "positions": [
     {
       "code": "048410",
@@ -28,6 +28,39 @@
       "eval_amount": 9737000,
       "pnl_pct": -2.59,
       "hold_days": 3
+    },
+    {
+      "code": "347700",
+      "name": "스피어",
+      "qty": 319,
+      "entry_price": 31300,
+      "entry_date": "2026-12-30",
+      "current_price": 31300,
+      "eval_amount": 9984700,
+      "pnl_pct": 0.0,
+      "hold_days": 0
+    },
+    {
+      "code": "000250",
+      "name": "삼천당제약",
+      "qty": 42,
+      "entry_price": 234500,
+      "entry_date": "2026-12-30",
+      "current_price": 234500,
+      "eval_amount": 9849000,
+      "pnl_pct": 0.0,
+      "hold_days": 0
+    },
+    {
+      "code": "295310",
+      "name": "에이치브이엠",
+      "qty": 112,
+      "entry_price": 88500,
+      "entry_date": "2026-12-30",
+      "current_price": 88500,
+      "eval_amount": 9912000,
+      "pnl_pct": 0.0,
+      "hold_days": 0
     }
   ],
   "closed_trades": [
@@ -233,5 +266,5 @@
     "realized_pnl": 4233556,
     "mdd_pct": null
   },
-  "updated_at": "2026-12-29T16:19:32+09:00"
+  "updated_at": "2026-12-30T09:13:15+09:00"
 }
